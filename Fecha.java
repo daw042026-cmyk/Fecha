@@ -1,8 +1,14 @@
 package examen;
 
+/**
+ * @author daw104
+ * @version 1.0
+ */
 public class Fecha {
-	public static boolean validarFecha(int dia, int mes, int anio) {
-		boolean fechaValida = false;
+	public static boolean fechaValida;
+
+	public static boolean validarFecha(int anio, int mes, int dia) {
+		fechaValida = false;
 		if ((dia > 0) && (mes > 0) && (anio > 0)) {
 			if ((mes <= 12) && (dia <= 31)) {
 				if (mes == 2) {
